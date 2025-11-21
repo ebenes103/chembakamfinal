@@ -1,0 +1,357 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.card{
+    height: 3vh;
+    width: 100%;
+    background-color: bisque;
+    border-top-left-radius: 10px;
+}
+
+
+.card2{
+    height:15vh;
+    width: 100%;
+    background-color: rgb(54, 48, 48);
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+.left img{
+    height: 15vh;
+    width: 20vw;
+
+}
+.select{
+    /* border: 0px; */
+    background-color: transparent;
+    color: white;
+    height: 3vh;
+    width: 6vw;
+    border: 0px;
+
+}
+
+.center{
+    gap: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;   
+}
+
+.links a{
+    color: white;
+    text-decoration: none;
+}
+
+.links{
+    display: flex;
+    gap: 40px;
+}
+
+.right{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    
+}
+
+.right input{
+    height: 4vh;
+    width: 15vw;
+     background-color: transparent;
+}
+
+.right img{
+    height: 5vh;
+    width: 3vw;
+}
+
+.thirdsection{
+    height: 75vh;
+    width: 100%;
+    border: 1px;
+    background-color: blue;
+    background-image: url("thirdsection/WhatsApp Image 2025-11-14 at 11.08.31 AM.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+}
+
+.thirdsection h1{
+    color: white;
+    
+}
+.inside{
+    justify-items: center;
+}
+.inside img{
+    display: flex;
+    flex-direction: column;
+}
+.button2{
+    height: 6vh;
+    width: 13vw;
+    color: grey;
+    font-size: medium;
+    
+}
+.button1{
+     height: 6vh;
+    width: 12vw;
+    color: grey;
+    font-size: medium;
+}
+
+.buttons{
+    justify-content: start;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.fourthsection{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.cardz{
+  width: 10vw;
+  height: 10vw;
+  border-radius: 50%; 
+}
+
+.cardz p{
+    text-align: center;
+}
+
+.cardz img{
+    width: 10vw;
+  height: 10vw;
+   border-radius: 50%;
+}
+
+.cardp p{
+    text-align: center;
+    color: grey;
+    width: 250px;
+}
+
+.fifthsection h1{
+    padding-top: 60px;
+    color: grey;
+    text-align: center;
+}
+
+
+
+
+
+
+.cards1{
+    height: 40vh;
+    width: 20vw;
+    /* background-image: url(fifthsection/pic1.webp);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    margin: 100px;
+}
+.cards1 img{
+    height: 40vh;
+    width: 20vw;
+}
+.cardsimgp img{
+    height: 3vh;
+    width: 2vw;
+}
+.cardsimgp{
+    display: flex;
+    justify-content: space-evenly;
+}
+.cardsimgp p{
+    color: grey;
+}
+.cardsbutton p{
+    font-size: large;
+}
+.cardsbutton button{
+    height: 5vh;
+    width: 10vw;
+}
+
+
+
+
+.cards{
+    height: 40vh;
+    width: 20vw;
+   
+}
+.cards img{
+    height: 40vh;
+    width: 20vw;
+}
+.cardsimgp img{
+    height: 3vh;
+    width: 2vw;
+}
+.cardsimgp{
+    display: flex;
+    justify-content: space-evenly;
+}
+.cardsimgp p{
+    color: grey;
+}
+.cardsbutton p{
+    font-size: large;
+}
+.cardsbutton button{
+    height: 5vh;
+    width: 10vw;
+}
+
+.sixthsection{
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+
+
+}
+
+
+
+
+
+.sixthsection button{
+    height: 7vh;
+    width: 20vw;
+    padding-top: 10px;
+
+}
+
+
+.secondlastcards{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+.seventhsection h1{
+    
+    text-align: center;
+    color: grey;
+    padding-top: 50px;
+}
+.eightthsection{
+    padding-top: 150px;
+}
+
+
+.ninthsection button{
+    height: 7vh;
+    width: 20vw;
+    /* padding-top: 10px; */
+
+}
+
+
+
+.ninthsection {
+    display: flex;
+    justify-content: center;
+    padding-top: 200px;
+
+}
+
+
+
+.lacrds1,.lacrds2,.lacrds3,.lacrds4{
+    height: 50vh;
+    width: 30vw;
+    background-color:rgb(54, 48, 48);
+    /* border: 1px solid black; */
+}
+
+.lastcards{
+    display: flex;
+}
+.lacrds1 img{
+   padding-top: 50px;
+}
+.tenthsection{
+    padding-top: 50px;
+}
+.lastlogos{
+    display: flex;
+    justify-content: space-evenly;
+}
+.lastlogos img{
+    height: 5vh;
+    width: 2vw;
+}
+.lacrds1 p{
+    text-align: center;
+    padding-top: 50px;
+}
+
+
+.lacrds2 h4{
+    color: white;
+    text-align: center;
+      padding-top: 30px;
+}
+.lacrds2 a{
+     text-decoration: none;
+     color: white;
+     display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+
+
+.lacrds3 h4{
+    color: white;
+    text-align: center;
+      padding-top: 30px;
+}
+.lacrds3 a{
+     text-decoration: none;
+     color: white;
+     display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+.lacrds4 h4{
+     color: white;
+    text-align: center;
+      padding-top: 30px;
+}
+.location img,.phone img,.time img{
+     height: 5vh;
+    width: 2vw;
+}
+.location{
+    display: flex;
+    margin: 40px;
+    justify-content: space-around;
+}
+.phone{
+    display: flex;
+     margin-left: 60px;
+     gap: 20px;
+    
+}
+    
+
+.time{
+    display: flex;
+    margin-left: 60px; 
+  gap: 20px;
+  padding-top: 40px;
+}
